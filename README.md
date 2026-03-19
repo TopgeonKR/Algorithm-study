@@ -250,3 +250,8 @@ OT(j)의 단조 감소 후 증가하는 성질을 이용하여
 - 0보다 크면 j+1이 오히려 나쁘다. 즉 최소값은 이미 mid 왼쪽에 있다 오른쪽 절반 버리고 right = mid로
 - 0이면 그 근처가 최적.
 ---
+
+관련 문제
+https://www.acmicpc.net/problem/2805
+https://www.acmicpc.net/problem/2470
+https://www.acmicpc.net/problem/3079
